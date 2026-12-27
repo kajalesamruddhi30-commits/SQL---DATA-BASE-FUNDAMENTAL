@@ -1,0 +1,50 @@
+//using joints methods 
+
+USE college_data;
+
+//create department table
+CREATE TABLE department (
+    branch VARCHAR(50),
+    city VARCHAR(50),
+    email VARCHAR(100)
+);
+
+//insert the input values
+INSERT INTO department (branch, city, email)
+VALUES
+('ECE', 'nashik', 'sanskru@gmail.com'),
+('ENTC', 'jalgoan', 'tejal@gmail.com'),
+('computer', 'pune', 'dev@gmail.com');
+
+//create employee table
+CREATE TABLE employee (
+    roll_no INT PRIMARY KEY,
+    name VARCHAR(50),
+    branch VARCHAR(50)
+);
+
+//insert the input values
+INSERT INTO student (roll_no, name, branch)
+VALUES
+(1, 'sansk ruti', 'ECE'),
+(2, 'tejal', 'ENTC'),
+(3, 'devyani', 'computer');
+
+//display the table
+SELECT * FROM student;
+
+//to join the tables
+SELECT employees.roll_no,
+employees.name,
+employees.branch,
+department.city,
+department.email
+
+
+    FROM employees
+    INNER JOIN department
+    ON employees.branch=department.branch;
+
+
+
+

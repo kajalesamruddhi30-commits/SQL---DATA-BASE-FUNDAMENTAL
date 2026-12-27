@@ -1,0 +1,24 @@
+CREATE DATABASE college_data;
+
+USE college_data;
+
+//craate a student table
+CREATE TABLE students (
+    student_id INT PRIMARY KEY,
+    name VARCHAR(50),
+    phone_number BIGINT,
+    city VARCHAR(50),
+    marks INT
+);
+
+//insert the input values
+INSERT INTO students (student_id, name, phone_number, city, marks)
+VALUES
+(10, 'tanvi', 9404968411, 'sangamner', 86),
+(11, 'akshada', 9086776392, 'nashik', 85),
+(12, 'khushi', 9586400948, 'jalgoan', 66),
+(13, 'poonam', 9374850328, 'nashik', 91),
+(14, 'samruddhi', 9384756284, 'pune', 96);
+
+//display into table
+SELECT * FROM students;
