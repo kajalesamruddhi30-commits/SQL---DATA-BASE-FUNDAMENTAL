@@ -2,7 +2,7 @@ CREATE DATABASE college_data;
 
 USE college_data;
 
-//craate a student table
+//crate a student table
 CREATE TABLE students (
     student_id INT PRIMARY KEY,
     name VARCHAR(50),
@@ -22,3 +22,7 @@ VALUES
 
 //display into table
 SELECT * FROM students;
+
+//calculate average of marks
+SELECT AVG(marks) AS average_marks
+FORM students;
